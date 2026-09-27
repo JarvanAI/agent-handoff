@@ -10,9 +10,9 @@ import json
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Union
 
-from handoff.adapters.base import BaseSessionAdapter
-from handoff.core.penetrator import LogPenetrator
-from handoff.models import (
+from agent_handoff.adapters.base import BaseSessionAdapter
+from agent_handoff.core.penetrator import LogPenetrator
+from agent_handoff.models import (
     ToolCallRecord,
     ToolResultRecord,
     TurnRole,

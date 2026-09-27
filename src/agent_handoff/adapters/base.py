@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Union
 
-from handoff.models import UnifiedTurn
+from agent_handoff.models import UnifiedTurn
 
 
 class BaseSessionAdapter(ABC):

@@ -10,8 +10,8 @@ import json
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple, Union
 
-from handoff.adapters.base import BaseSessionAdapter
-from handoff.models import (
+from agent_handoff.adapters.base import BaseSessionAdapter
+from agent_handoff.models import (
     ToolCallRecord,
     ToolResultRecord,
     TurnRole,

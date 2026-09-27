@@ -6,11 +6,11 @@ from pathlib import Path
 import time
 from typing import Any, Dict, List, Optional, Union
 
-from handoff.adapters import BaseSessionAdapter, detect_adapter, get_adapter
-from handoff.core.anchor_engine import AnchorEngine
-from handoff.core.noise_filter import NoiseFilter
-from handoff.core.state_machine import DecisionStateMachine
-from handoff.models import DistillationResult, UnifiedTurn
+from agent_handoff.adapters import BaseSessionAdapter, detect_adapter, get_adapter
+from agent_handoff.core.anchor_engine import AnchorEngine
+from agent_handoff.core.noise_filter import NoiseFilter
+from agent_handoff.core.state_machine import DecisionStateMachine
+from agent_handoff.models import DistillationResult, UnifiedTurn
 
 
 class DistillationEngine:

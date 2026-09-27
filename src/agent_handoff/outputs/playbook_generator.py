@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Union
 
-from handoff.models import (
+from agent_handoff.models import (
     AnchorRecord,
     AnchorType,
     AntiPatternRecord,

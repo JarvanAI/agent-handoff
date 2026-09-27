@@ -5,12 +5,12 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Dict, Optional, Type, Union
 
-from handoff.adapters.antigravity import AntigravityAdapter
-from handoff.adapters.base import BaseSessionAdapter
-from handoff.adapters.claude_code import ClaudeCodeAdapter
-from handoff.adapters.codex import CodexAdapter
-from handoff.adapters.cursor import CursorAdapter
-from handoff.adapters.grok import GrokAdapter
+from agent_handoff.adapters.antigravity import AntigravityAdapter
+from agent_handoff.adapters.base import BaseSessionAdapter
+from agent_handoff.adapters.claude_code import ClaudeCodeAdapter
+from agent_handoff.adapters.codex import CodexAdapter
+from agent_handoff.adapters.cursor import CursorAdapter
+from agent_handoff.adapters.grok import GrokAdapter
 
 _ADAPTER_REGISTRY: Dict[str, Type[BaseSessionAdapter]] = {
     "antigravity": AntigravityAdapter,

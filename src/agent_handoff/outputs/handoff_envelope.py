@@ -14,7 +14,7 @@ import re
 from typing import Any, Dict, List, Optional, Union
 import uuid
 
-from handoff.models import (
+from agent_handoff.models import (
     AnchorRecord,
     AntiPatternRecord,
     DecisionEntity,

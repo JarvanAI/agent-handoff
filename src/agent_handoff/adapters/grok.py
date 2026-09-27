@@ -9,8 +9,8 @@ import json
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Union
 
-from handoff.adapters.base import BaseSessionAdapter
-from handoff.models import TurnRole, UnifiedTurn
+from agent_handoff.adapters.base import BaseSessionAdapter
+from agent_handoff.models import TurnRole, UnifiedTurn
 
 
 class GrokAdapter(BaseSessionAdapter):
